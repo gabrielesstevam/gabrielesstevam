@@ -1,20 +1,21 @@
 {
-  "texto":[
-    
-  "Sou estudante do 2º período de Sistemas para Internet no IFRN, onde venho construindo minha base em desenvolvimento de software e explorando diferentes tecnologias para a criação de aplicações web.",
-  
-  "Atualmente, busco uma oportunidade profissional na área de desenvolvimento, na qual possa aplicar meus conhecimentos, adquirir experiência prática e aprofundar minhas habilidades em desenvolvimento Front-End, boas práticas de programação e criação de interfaces intuitivas, acessíveis e responsivas."],
-
-  "tecnologias":[
-    { "nome": "HTML5" },
-    { "nome": "CSS3" },
-    { "nome": "JavaScript" },
-    { "nome": "TypeScript" },
-    { "nome": "TailwindCSS" },
-    { "nome": "ReactJS" },
-    { "nome": "NextJS" },
-    { "nome": "Vite" },
-    { "nome": "Git/GitHub" },
-    { "nome": "Python" }
+  "titulo": "SOBRE MIM",
+  "tituloConhecimentos": "CONHECIMENTOS",
+  "subtituloConhecimentos": "TÉCNICOS",
+  "paragrafos": [
+    "Sou estudante do 2º período de Sistemas para Internet no IFRN, onde venho construindo minha base em desenvolvimento de software e explorando diferentes tecnologias para a criação de aplicações web.",
+    "Atualmente, busco uma oportunidade profissional na área de desenvolvimento, na qual possa aplicar meus conhecimentos, adquirir experiência prática e aprofundar minhas habilidades em desenvolvimento Front-End, boas práticas de programação e criação de interfaces intuitivas, acessíveis e responsivas."
+  ],
+  "tecnologias": [
+    "HTML5",
+    "CSS3",
+    "JavaScript",
+    "TypeScript",
+    "TailwindCSS",
+    "ReactJS",
+    "NextJS",
+    "Vite",
+    "Git/GitHub",
+    "Python"
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "titulo": "Portfólio | Gabriel Estevam",
+    "descricao": "Desenvolvedor Front-End Júnior"
+  },
+  "navegacao": [
+    {
+      "nome": "Início",
+      "link": "/"
+    },
+    {
+      "nome": "Sobre",
+      "link": "/sobre"
+    },
+    {
+      "nome": "Projetos",
+      "link": "/projetos"
+    },
+    {
+      "nome": "Formação",
+      "link": "/formacao"
+    },
+    {
+      "nome": "Experiência",
+      "link": "/experiencia"
+    },
+    {
+      "nome": "Contato",
+      "link": "/contato"
+    }
+  ],
+  "rodape": {
+    "direitosAutorais": "2026 Gabriel Estevam"
+  }
+}

@@ -1,6 +1,5 @@
 "use client";
 import { motion } from "motion/react"
-import { AnimatePresence } from "motion/react"
 import Projetos from "../../public/data/projetos.json";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight, faGlobe } from "@fortawesome/free-solid-svg-icons";
@@ -29,7 +28,8 @@ function AcharIcon(text: string) {
     case ("Tailwind"): {
       return (faTailwindCss)
     }
-    case ("React"): {
+    case ("React"):
+    case ("ReactJS"): {
       return (faReact)
     }
     case ("Ts"): {
@@ -48,9 +48,9 @@ export default function Home() {
     <>
       <div
         className="text-white p-5 m-2 flex gap-6 flex-col">
-        <h2 className="text-4xl lg:text-5xl font-extrabold gradientText inline-block w-fit">PROJETOS</h2>
+        <h2 className="text-4xl lg:text-5xl font-extrabold gradientText inline-block w-fit">{Projetos.titulo}</h2>
         <div className="flex flex-col gap-3 lg:grid grid-cols-2 lg:gap-5">
-          {Projetos.map((projeto, index) => (
+        {Projetos.projetos.slice().reverse().map((projeto, index) => (
             <motion.div
               key={projeto.titulo}
               initial={{ scale: 0, opacity: 0 }}
@@ -98,7 +98,7 @@ export default function Home() {
                     transition={{ type: "spring" }}
                     className="flex items-center gap-3 p-2 border border-purple-500 bg-linear-to-r from-[#8800f780] to-transparent w-fit rounded-2xl text-purple-300"
                   >
-                    Confira o Resultado
+                    {Projetos.textoBotao}
                     <FontAwesomeIcon icon={faArrowRight} />
                   </motion.p>
 
@@ -138,24 +138,6 @@ export default function Home() {
 
 
 
-      {/* <div className="text-white p-5 m-2 flex gap-6 flex-col">
-        <h2 className="text-4xl font-extrabold gradientText inline-block w-fit">SOBRE MIM</h2>
-        <p className="text-justify">{Sobre.texto[0]}</p>
-        <p className="text-justify">{Sobre.texto[1]}</p>
-        <div>
-          <h2 className="text-4xl font-extrabold gradientText inline">CONHECIMENTOS</h2>
-          <h2 className="text-3xl font-extrabold">TÉCNICOS</h2>
-        </div>
-        <div className="flex flex-wrap gap-3">
-          {Sobre.tecnologias.map((tecnologia) => {
-            return (
-              <div key={tecnologia.name} className="p-3 bg-linear-to-r from-[#ffffff80] to-transparent rounded-2xl border">
-                {tecnologia.name}
-              </div>
-            )
-          })}
-        </div>
-      </div> */}
     </>
   );
 }

@@ -7,10 +7,11 @@ import Header from "../components/Header/Header";
 import Footer from "../components/Footer/Footer";
 import { Poppins } from "next/font/google";
 import PageTransition from "../components/PageTransition/PageTransition"
+import Site from "../public/data/site.json";
 
 export const metadata: Metadata = {
-  title: "Portfólio | Gabriel Estevam",
-  description: "Desenvolvedor Front-End Júnior",
+  title: Site.metadata.titulo,
+  description: Site.metadata.descricao,
 };
 
 const poppins = Poppins({

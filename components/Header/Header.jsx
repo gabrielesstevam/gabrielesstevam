@@ -5,15 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faBars, faCircleXmark } from "@fortawesome/free-solid-svg-icons";
 import { useState } from "react";
 import Link from "next/link"
-
-const LinkList = [
-  {name: "Início", link:"/"},
-  {name: "Sobre", link:"/sobre"},
-  {name: "Projetos", link:"/projetos"},
-  {name: "Formação", link:"/formacao"},
-  {name: "Experiência", link:"/experiencia"},
-  {name: "Contato", link:"/contato"},
-]
+import Site from "../../public/data/site.json";
 
 export default function Header() {
   const [isMenuEnabled, setIsMenuEnabled] = useState(false)
@@ -30,6 +22,7 @@ export default function Header() {
       <AnimatePresence>
         {isMenuEnabled ? (
           <motion.div 
+          key="mobile-menu"
           initial={{ x: 250 }}
           animate={{ x: 0 }}
           exit={{ x: 250 }}
@@ -45,11 +38,11 @@ export default function Header() {
 
             <div className="h-full flex justify-center items-center">
                 <ul className="border-r p-5 flex flex-col landscape:gap-5 gap-15 text-lg">
-                  {LinkList.map((link)=> {
+                  {Site.navegacao.map((link)=> {
                     return(
-                      <li key={link.name} className="text-end link">
+                      <li key={link.nome} className="text-end link">
                         <Link href={link.link} onClick={() => setIsMenuEnabled(false)}>
-                          {link.name}
+                          {link.nome}
                         </Link>
                       </li>
                     )
@@ -65,15 +58,15 @@ export default function Header() {
 
       <div className="hidden md:flex text-white h-20 justify-center items-center">
         <ul className="text-white flex border-b justify-center items-center w-fit gap-8 py-2 px-5">
-          {LinkList.map((link) => {
+          {Site.navegacao.map((link) => {
             return( 
-              <motion.p key={link.name}
+              <motion.p key={link.nome}
                 whileHover={{ scale:1.2,  textShadow: "1px 1px 20px #ffffff" }}
                 whileTap={{ scale:1.7 }}
                 transition={{ type:"spring", }}
                 >
                 <Link  href={link.link}>
-                  {link.name}
+                  {link.nome}
                 </Link>
               </motion.p>
             ) 

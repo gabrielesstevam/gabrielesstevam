@@ -1,0 +1,20 @@
+{
+  "titulo": "CONTATO",
+  "contatos": [
+    {
+      "tipo": "linkedin",
+      "nome": "gabrielesstevam",
+      "url": "https://www.linkedin.com/in/gabrielesstevam/"
+    },
+    {
+      "tipo": "github",
+      "nome": "gabrielesstevam",
+      "url": "https://github.com/gabrielesstevam"
+    },
+    {
+      "tipo": "email",
+      "nome": "gsfe1502@gmail.com",
+      "url": "mailto:gsfe1502@gmail.com"
+    }
+  ]
+}

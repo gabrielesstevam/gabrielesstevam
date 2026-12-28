@@ -1,0 +1,12 @@
+{
+  "nome": "GABRIEL ESTEVAM",
+  "cargo": "DESENVOLVEDOR",
+  "area": "FRONT-END",
+  "nivel": "JÚNIOR",
+  "apresentacao": "Olá! Sou Gabriel, estudante de Sistemas para Internet no IFRN, apaixonado por tecnologia e desenvolvimento web. Estou desenvolvendo minhas habilidades em programação e criando projetos para evoluir como desenvolvedor.",
+  "curriculo": {
+    "arquivo": "/data/Currículo_GabrielEstevam.pdf",
+    "nomeArquivo": "Currículo_GabrielEstevam.pdf",
+    "texto": "Baixe meu currículo aqui!"
+  }
+}

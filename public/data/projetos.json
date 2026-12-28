@@ -1,32 +1,41 @@
-[
-  
-  {
-    "data":"10.2026",
-    "titulo":"ALGORITMO DE TEMPORIZADOR",
-    "descricao":"Prática de ReactJS, parar aprofundar no uso de useState, useEffect e useRef.",
-    "tecnologias":[
-      "Html", "Css", "Js", "Tailwind", "ReactJS"
-    ],
-    "github":"https://github.com/gabrielesstevam/projeto_temporizador",
-    "site":"https://gabrielesstevam.github.io/projeto_temporizador/"
-  },
-  {
-    "data":"07.2026",
-    "titulo":"SIMULADOR DE LOTERIA",
-    "descricao":"Projeto universitário desenvolvido para fins avaliativos, nele foi praticado a manipulação de arquivos csv, implementação de interface gráfica com Tkinter, e trabalho em equipe",
-    "tecnologias":[
-      "Python"
-    ],
-    "github":"https://github.com/gabrielesstevam/projeto_loteria"
-  },
-  {
-    "data":"09.2026",
-    "titulo":"DASHBOARD CLIMÁTICO",
-    "descricao":"Prática de JavaScript, com foco em consumo de APIs, modularização do código, manipulação do DOM e uso do LocalStorage.",
-    "tecnologias":[
-      "Html", "Css", "Js"
-    ],
-    "github":"https://github.com/gabrielesstevam/projeto_dashboard_climatico",
-    "site":"https://gabrielesstevam.github.io/projeto_dashboard_climatico/"
-  }
-]
+{
+  "titulo": "PROJETOS",
+  "textoBotao": "Confira o Resultado",
+  "projetos": [
+    {
+      "data": "07.2026",
+      "titulo": "SIMULADOR DE LOTERIA",
+      "descricao": "Projeto universitário desenvolvido para fins avaliativos, nele foi praticada a manipulação de arquivos CSV, a implementação de interface gráfica com Tkinter e o trabalho em equipe.",
+      "tecnologias": [
+        "Python"
+      ],
+      "github": "https://github.com/gabrielesstevam/projeto_loteria"
+    },
+    {
+      "data": "09.2026",
+      "titulo": "DASHBOARD CLIMÁTICO",
+      "descricao": "Prática de JavaScript, com foco em consumo de APIs, modularização do código, manipulação do DOM e uso do LocalStorage.",
+      "tecnologias": [
+        "Html",
+        "Css",
+        "Js"
+      ],
+      "github": "https://github.com/gabrielesstevam/projeto_dashboard_climatico",
+      "site": "https://gabrielesstevam.github.io/projeto_dashboard_climatico/"
+    },
+    {
+      "data": "10.2026",
+      "titulo": "ALGORITMO DE TEMPORIZADOR",
+      "descricao": "Prática de ReactJS, para aprofundar o uso de useState, useEffect e useRef.",
+      "tecnologias": [
+        "Html",
+        "Css",
+        "Js",
+        "Tailwind",
+        "ReactJS"
+      ],
+      "github": "https://github.com/gabrielesstevam/projeto_temporizador",
+      "site": "https://gabrielesstevam.github.io/projeto_temporizador/"
+    }
+  ]
+}
